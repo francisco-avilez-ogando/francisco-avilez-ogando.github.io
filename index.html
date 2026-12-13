@@ -13,6 +13,7 @@
   <meta property="og:title" content="Francisco Avilez Ogando – Técnico de Redes, Segurança e Sistemas TI">
   <meta property="og:description" content="Gestão e Administração de Redes (LAN/WAN, Cisco, VLAN), Segurança de Redes e Cibersegurança (VPN, Firewall, Políticas de Segurança ISTEC, CNCS), Windows Server, Active Directory e Linux. Oeiras/Lisboa e Remoto PT/UE.">
   <meta property="og:url" content="https://francisco-avilez-ogando.github.io/">
+  <meta property="og:image" content="https://francisco-avilez-ogando.github.io/avatar.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -21,6 +22,7 @@
     "jobTitle": "Técnico de Redes, Segurança e Sistemas TI",
     "description": "Técnico de Redes, Segurança e Sistemas TI focado em gestão, administração e segurança de redes e infraestruturas de sistemas (CTeSP ISTEC Lisboa, 2.º ano Licenciatura em Engenharia de Redes e Segurança Informática, Cisco Networking Academy, 3 certificações CNCS), com experiência prática empresarial na WERK IT Solutions, Águas de Portugal e EPAL.",
     "url": "https://francisco-avilez-ogando.github.io/",
+    "image": "https://francisco-avilez-ogando.github.io/avatar.jpg",
     "email": "mailto:francisco.ogandhi@gmail.com",
     "address": {
       "@type": "PostalAddress",
@@ -54,10 +56,8 @@
     "sameAs": [
       "https://www.linkedin.com/in/francisco-avilez-ogando",
       "https://github.com/francisco-avilez-ogando",
-      "https://gravatar.com/instantlyagilec2fa692d9b",
       "https://about.me/francisco-avilez-ogando",
-      "https://pt.teamlyzer.com/users/profile/francisco-avilez-ogando",
-      "https://www.credly.com/users/francisco-avilez-ogando"
+      "https://gravatar.com/instantlyagilec2fa692d9b"
     ]
   }
   </script>
@@ -90,13 +90,27 @@
       padding: 24px 28px;
       margin-bottom: 18px;
     }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+    }
     h1 {
-      margin: 0 0 6px;
+      margin: 0 0 4px;
       font-size: 1.85rem;
       color: var(--text);
     }
     .subtitle {
-      margin: 0 0 14px;
+      margin: 0;
       font-size: 1.05rem;
       font-weight: 600;
       color: var(--accent);
@@ -164,19 +178,26 @@
       font-size: 0.85rem;
       margin-top: 24px;
     }
+    @media (max-width: 560px) {
+      .hero { flex-direction: column; align-items: flex-start; gap: 12px; }
+    }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <h1>Francisco Avilez Ogando</h1>
-      <p class="subtitle">Técnico de Redes, Segurança e Sistemas TI · Network, Security &amp; Systems Technician</p>
+      <div class="hero">
+        <img class="avatar" src="avatar.jpg" alt="Francisco Avilez Ogando – Técnico de Redes, Segurança e Sistemas TI" width="84" height="84">
+        <div>
+          <h1>Francisco Avilez Ogando</h1>
+          <p class="subtitle">Técnico de Redes, Segurança e Sistemas TI · Network, Security &amp; Systems Technician</p>
+        </div>
+      </div>
       <p class="meta">Oeiras, Lisboa, Cascais, Amadora/Alfragide e Loures (Presencial) · 100% Remoto Portugal e União Europeia · Português (nativo) &amp; Inglês técnico operacional</p>
       <div class="links">
         <a class="primary" href="https://www.linkedin.com/in/francisco-avilez-ogando" rel="me noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/francisco-avilez-ogando" rel="me noopener noreferrer">GitHub</a>
-        <a href="https://www.credly.com/users/francisco-avilez-ogando" rel="me noopener noreferrer">Credly</a>
-        <a href="https://pt.teamlyzer.com/users/profile/francisco-avilez-ogando" rel="me noopener noreferrer">Teamlyzer</a>
+        <a href="https://www.itjobs.pt/user/cv/share/ba34gdrtxa0w" rel="noopener noreferrer">CV (PDF)</a>
         <a href="https://about.me/francisco-avilez-ogando" rel="me noopener noreferrer">About.me</a>
         <a href="https://gravatar.com/instantlyagilec2fa692d9b" rel="me noopener noreferrer">Gravatar</a>
         <a href="mailto:francisco.ogandhi@gmail.com">francisco.ogandhi@gmail.com</a>
